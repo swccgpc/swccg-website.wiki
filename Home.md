@@ -1,6 +1,11 @@
 * This wiki is is for use by the **StarWars CCG Website Team**.
 * For information about the **StarWars Customizable Card Game**, visit [www.starwarsccg.org](https://www.starwarsccg.org)
 
+## Links
+
+* [Create a large link with an icon to the left of it](Create-a-large-link-with-an-icon-to-the-left-of-it)
+
+
 ## Images
 
 * Images should be stored on `res.starwarsccg.org`.
