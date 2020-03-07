@@ -19,25 +19,31 @@
 
 ```html
 <img style="width:233px; height:85px;"
-     src="https://res.starwarsccg.org/buttons/swccgpc_bw.svg"
-     onerror="this.onerror=null; this.src='https://res.starwarsccg.org/buttons/swccgpc_bw.png'" />
+     src="https://res.starwarsccg.org/swccgpc_bw.svg"
+     onerror="this.onerror=null; this.src='https://res.starwarsccg.org/swccgpc_bw.png'" />
 ```
 
 | svg with png failover | png |
 |-----------------------|-----|
-| <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/buttons/swccgpc_bw.svg" onerror="this.onerror=null; this.src='https://res.starwarsccg.org/buttons/swccgpc_bw.png'" /> | <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/buttons/swccgpc_bw.png" /> |
+| <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/swccgpc_bw.svg" onerror="this.onerror=null; this.src='https://res.starwarsccg.org/swccgpc_bw.png'" /> | <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/swccgpc_bw.png" /> |
 
 ### Blue and White
 
 ```html
 <img style="width:233px; height:85px;"
      src="https://res.starwarsccg.org/swccgpc_blue.svg"
-     onerror="this.onerror=null; this.src='https://res.starwarsccg.org/buttons/swccgpc_blue.png'" />
+     onerror="this.onerror=null; this.src='https://res.starwarsccg.org/swccgpc_blue.png'" />
 ```
 
 | svg with png failover | png |
 |-----------------------|-----|
-| <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/buttons/swccgpc_blue.svg" onerror="this.onerror=null; this.src='https://res.starwarsccg.org/buttons/swccgpc_blue.png'" /> | <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/buttons/swccgpc_blue.png" /> |
+| <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/swccgpc_blue.svg" onerror="this.onerror=null; this.src='https://res.starwarsccg.org/swccgpc_blue.png'" /> | <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/swccgpc_blue.png" /> |
+
+
+
+
+
+
 
 
 
