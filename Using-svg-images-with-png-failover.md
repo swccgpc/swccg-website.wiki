@@ -13,5 +13,60 @@
      onerror="this.onerror=null; this.src='/pix/menu-icon.png'" />
 ```
 
+## Example: Software Page Download Buttons
+
+
+
+### Holotable
+
+```html
+<img style="width:233px; height:85px;"
+     src="https://res.starwarsccg.org/buttons/holotable.svg"
+     onerror="this.onerror=null; this.src='https://res.starwarsccg.org/buttons/holotable.png'" />
+```
+
+| svg with png failover | png |
+|-----------------------|-----|
+| <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/buttons/holotable.svg" onerror="this.onerror=null; this.src='https://res.starwarsccg.org/buttons/holotable.png'" /> | <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/buttons/holotable.png" /> |
+
+
+### SWCCG DB
+
+```html
+<img style="width:233px; height:85px;"
+     src="https://res.starwarsccg.org/buttons/swccgdb.svg"
+     onerror="this.onerror=null; this.src='https://res.starwarsccg.org/buttons/swccgdb.png'" />
+```
+
+| svg with png failover | png |
+|-----------------------|-----|
+| <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/buttons/swccgdb.svg" onerror="this.onerror=null; this.src='https://res.starwarsccg.org/buttons/swccgdb.png'" /> | <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/buttons/swccgdb.png" /> |
+
+
+### SWIP
+
+```html
+<img style="width:233px; height:85px;"
+     src="https://res.starwarsccg.org/buttons/swip.svg"
+     onerror="this.onerror=null; this.src='https://res.starwarsccg.org/buttons/swip.png'" />
+```
+
+| svg with png failover | png |
+|-----------------------|-----|
+| <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/buttons/swip.svg" onerror="this.onerror=null; this.src='https://res.starwarsccg.org/buttons/swip.png'" /> | <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/buttons/swip.png" /> |
+
+
+### VKit Desktop
+
+```html
+<img style="width:233px; height:85px;"
+     src="https://res.starwarsccg.org/buttons/vkitdesktop.svg"
+     onerror="this.onerror=null; this.src='https://res.starwarsccg.org/buttons/vkitdesktop.png'" />
+```
+
+| svg with png failover | png |
+|-----------------------|-----|
+| <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/buttons/vkitdesktop.svg" onerror="this.onerror=null; this.src='https://res.starwarsccg.org/buttons/vkitdesktop.png'" /> | <img style="width:233px; height:85px;" src="https://res.starwarsccg.org/buttons/vkitdesktop.png" /> |
+
 
 
