@@ -1,6 +1,9 @@
 * This wiki is is for use by the **StarWars CCG Website Team**.
 * For information about the **StarWars Customizable Card Game**, visit [www.starwarsccg.org](https://www.starwarsccg.org)
 
+## Beaver Builder
+* [Customize Content Background Color](Customize-Content-Background-Color)
+
 ## Links
 
 * [Create a large link with an icon to the left of it](Create-a-large-link-with-an-icon-to-the-left-of-it)
