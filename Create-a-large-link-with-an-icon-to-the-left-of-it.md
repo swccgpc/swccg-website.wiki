@@ -2,6 +2,8 @@
 
 This code creates the `Questions? Contact Us` link on the core site footer.
 
+![Questions_Contact_Us.png](Questions_Contact_Us.png)
+
 ```html
 <a id="questions-contact-us" href="/contact">Questions? Contact Us</a>
 <style type="text/css">

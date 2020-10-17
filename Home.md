@@ -3,14 +3,19 @@
 
 ## Beaver Builder
 * [Customize Content Background Color](Customize-Content-Background-Color)
+* [Edit a Section on a Page](Edit-a-Section-on-a-Page)
 
 ## Links
 
 * [Create a large link with an icon to the left of it](Create-a-large-link-with-an-icon-to-the-left-of-it)
 
 
-## Images
+## Images and Files
 
-* Images should be stored on `res.starwarsccg.org`.
+* Images and Files should be stored on `res.starwarsccg.org`.
 * [Using svg images with png failover](Using-svg-images-with-png-failover)
+
+### Forum Theming
+
 * [Update the Forum Logo to use an SVG instead of a GIF](Update-the-Forum-Logo-to-use-an-SVG-instead-of-a-GIF)
+
