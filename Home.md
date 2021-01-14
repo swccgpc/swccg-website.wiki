@@ -14,6 +14,7 @@
 
 * Images and Files should be stored on `res.starwarsccg.org`.
 * [Using svg images with png failover](Using-svg-images-with-png-failover)
+* [Card Images used for the links on the homepage](Card-Images-used-for-the-links-on-the-homepage)
 
 ### Forum Theming
 
