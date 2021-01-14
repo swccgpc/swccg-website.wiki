@@ -1,4 +1,4 @@
-| link                 | card source for image | card set |
+| link title           | card source for image | card set |
 |----------------------|-----------------------|-----------------------|
 | virtual cards        | Hunt down and destroy the Jedi | Special Edition / v13 |
 | advanced rulebook    | Obi-Wan's Journal | Reflections 2 |
