@@ -1,5 +1,6 @@
-* In ACP
-* Permissions Tab
+
+* In ACP
+* Permissions Tab
 * On the left sidebar, choose Forum Based Permissions
 * Group Forum Permissions
 * Select the forum
@@ -7,4 +8,6 @@
 * Advanced Permissions
 * Actions
 
+
 ![](volunteer_general_info_group_permissions.png)
+
