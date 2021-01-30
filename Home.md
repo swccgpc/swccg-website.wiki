@@ -8,13 +8,13 @@
 ## Links
 
 * [Create a large link with an icon to the left of it](Create-a-large-link-with-an-icon-to-the-left-of-it)
-
+* [Hyper route navigation on the home page](Hyper-route-navigation-on-the-home-page)
 
 ## Images and Files
 
 * Images and Files should be stored on `res.starwarsccg.org`.
 * [Using svg images with png failover](Using-svg-images-with-png-failover)
-* [Card Images used for the links on the homepage](Card-Images-used-for-the-links-on-the-homepage)
+* [Hyper route navigation on the home page](Hyper-route-navigation-on-the-home-page)
 
 ### Forum Theming
 
